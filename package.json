@@ -1,0 +1,13 @@
+
+{
+  "name": "quantora-betting-pro",
+  "version": "1.0.0",
+  "description": "Quantora live football prediction engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
